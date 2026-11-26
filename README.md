@@ -147,3 +147,8 @@ Inspired by **Data UI Mega Kit** with:
 ---
 
 **Built for OS + Computer Graphics Course** ⚡
+
+## Screenshots
+
+![CPU Scheduler AI Dashboard](docs/screenshots/01-dashboard.png)
+
