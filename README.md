@@ -152,3 +152,10 @@ Inspired by **Data UI Mega Kit** with:
 
 ![CPU Scheduler AI Dashboard](docs/screenshots/01-dashboard.png)
 
+
+## Live Demo
+
+- **Live URL:** https://cpu-scheduler-ai-live.vercel.app
+
+![AI Recommendation](docs/screenshots/02-ai-recommendation.png)
+
